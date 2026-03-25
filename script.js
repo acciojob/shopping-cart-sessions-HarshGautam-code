@@ -12,12 +12,12 @@ const productList = document.getElementById("product-list");
 const cartList = document.getElementById("cart-list");
 const clearBtn = document.getElementById("clear-cart-btn");
 
-// 👉 Get cart from sessionStorage
+// Get cart from sessionStorage
 function getCart() {
   return JSON.parse(sessionStorage.getItem("cart")) || [];
 }
 
-// 👉 Save cart to sessionStorage
+//  Save cart to sessionStorage
 function saveCart(cart) {
   sessionStorage.setItem("cart", JSON.stringify(cart));
 }
@@ -71,7 +71,7 @@ function clearCart() {
   renderCart();
 }
 
-// 👉 Event Delegation for Add to Cart
+// Event Delegation for Add to Cart
 productList.addEventListener("click", function (e) {
   if (e.target.classList.contains("add-to-cart-btn")) {
     const id = Number(e.target.dataset.id);
